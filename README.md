@@ -1,0 +1,1 @@
+# Gelombang_1
